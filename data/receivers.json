@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "name": "Helping Hands NGO",
+    "location": [13.0827, 80.2707],
+    "demand": 100,
+    "status": "ACTIVE"
+  }
+]
